@@ -13,3 +13,11 @@ Desconexión entre los viajeros que buscan experiencias turísticas auténticas 
 
 - Pagina web: Crearemos una plataforma web de turismo donde los viajeros puedan descubrir destinos por ciudades, conocer recomendaciones de lugares y actividades, y conectar con vendedores locales que ofrezcan productos y servicios como tours, transporte y artesanías.
 - objetivo: El objetivo es impulsar el turismo local y facilitar a los viajeros una experiencia completa en un solo lugar, combinando información turística confiable 
+
+
+
+# Clases principales del proyecto
+<img width="3227" height="739" alt="clases" src="https://github.com/user-attachments/assets/f3ce4659-e553-4820-975d-0888de7df1d9" />
+
+
+# relación entre los clientes y el servidor y sus capas
