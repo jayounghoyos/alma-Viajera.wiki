@@ -1,5 +1,5 @@
 # Bienvenidos a Alma viajera 
-** Integrantes **:
+Integrantes:
 - Juan Andrés Young Hoyos
 - Isabela mendoza
 - Alejandro Posada
