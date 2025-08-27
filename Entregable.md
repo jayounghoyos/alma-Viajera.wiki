@@ -28,5 +28,5 @@ Desconexión entre los viajeros que buscan experiencias turísticas auténticas 
 
 
 
-# ![Guía de los estilos y sus capas](https://github.com/jayounghoyos/alma-Viajera/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)
-# ![Reglas de programación](https://github.com/jayounghoyos/alma-Viajera/wiki/Reglas-de-programaci%C3%B3n)
+# [Guía de los estilos y sus capas](https://github.com/jayounghoyos/alma-Viajera/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)
+# [Reglas de programación](https://github.com/jayounghoyos/alma-Viajera/wiki/Reglas-de-programaci%C3%B3n)
