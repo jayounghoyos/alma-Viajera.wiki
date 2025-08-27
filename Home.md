@@ -1,4 +1,8 @@
 # Bienvenidos a Alma viajera 
+** Integrantes **:
+- Juan Andrés Young Hoyos
+- Isabela mendoza
+- Alejandro Posada
 
 ![WhatsApp Image 2025-08-25 at 23 42 17_87a7ec19](https://github.com/user-attachments/assets/18a6d182-bbd6-4616-b690-efc7301353f3)
 
