@@ -10,7 +10,7 @@
 * Background image/video of a beautiful destination (to inspire users)
 * Optional: filters (date, category, number of people)
 
-## Core Offerings (Main Sections) → the 5 cores you mentioned
+## Core Offerings (Main Sections)the 5 cores
 * Each should be clickable “cards” or “blocks” leading to its section/catalog.
 * Places: Discover destinations & landmarks.
 * Food: Taste local gastronomy.
