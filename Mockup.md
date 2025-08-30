@@ -8,7 +8,7 @@ https://www.figma.com/design/FZMzBiAzMW519nYL3zwyYC/Untitled?node-id=0-1&p=f&t=R
 * Navigation menu (Home, About, Contact, maybe Login/Register)
 * Language & Currency switcher (if international users)
 * Shopping Cart / Reservations icon
-* Search Bar (Hero section)
+## Search Bar (Hero section)
 * Prominent search bar: “Search for a place, activity, or tour”
 * Background image/video of a beautiful destination (to inspire users)
 * Optional: filters (date, category, number of people)
