@@ -31,6 +31,9 @@ https://www.figma.com/design/FZMzBiAzMW519nYL3zwyYC/Untitled?node-id=0-1&p=f&t=R
 * Contact info (email, phone, social media).
 * Newsletter signup (“Get travel tips and offers”).
 
+<img width="524" height="880" alt="image" src="https://github.com/user-attachments/assets/f4b5982f-7a9a-4b66-b9a6-bd3e31fd0a4a" />
+
+
 # Place
 ## Place name + image
 * hero banner with title + representative photo
@@ -52,3 +55,5 @@ https://www.figma.com/design/FZMzBiAzMW519nYL3zwyYC/Untitled?node-id=0-1&p=f&t=R
 
 ## Similar destinations
 * At the bottom, suggest other nearby destinations so the user doesn’t “dead-end” on this page.
+
+<img width="531" height="751" alt="image" src="https://github.com/user-attachments/assets/037132e8-096e-411e-a603-51f66d1018fd" />
