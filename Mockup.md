@@ -1,5 +1,7 @@
-# Home
+# Link to figma
 https://www.figma.com/design/FZMzBiAzMW519nYL3zwyYC/Untitled?node-id=0-1&p=f&t=Rx6l8A7HKlbFJiJu-0
+
+# Home
 
 ## Top Base (Header)
 * Logo + Branding (“Alma Viajera”)
@@ -28,3 +30,25 @@ https://www.figma.com/design/FZMzBiAzMW519nYL3zwyYC/Untitled?node-id=0-1&p=f&t=R
 * Quick links (FAQ, Privacy, Terms & Conditions).
 * Contact info (email, phone, social media).
 * Newsletter signup (“Get travel tips and offers”).
+
+# Place
+## Place name + image
+* hero banner with title + representative photo
+
+## Intro/description 
+* Intro/description about the place (“Cartagena: a colonial jewel by the Caribbean Sea”).
+
+## Search bar + filters 
+* Perfect to let the user explore within this place. 
+* Filters by the 5 categories (Food, Tours, Places, Activities, Souvenirs).
+* Could also allow filters like price, duration, popularity.
+
+## Top 5
+* Top 5 of each category. (curated lists: Top 5 restaurants, Top 5 tours, etc.) 
+* For each top item, add a “See More” or “Book Now” button.
+
+## Map
+* Map integration: Show where the place is located, and optionally highlight categories on a map (restaurants, activities, etc.)
+
+## Similar destinations
+* At the bottom, suggest other nearby destinations so the user doesn’t “dead-end” on this page.
