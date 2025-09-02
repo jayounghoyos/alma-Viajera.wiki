@@ -2,6 +2,7 @@
 https://tree.nathanfriend.com/
 
 # Raw
+```
 Alma Viajera
   apps
     __init__.py
@@ -29,8 +30,10 @@ Alma Viajera
   templates
   manage.py
   db.sqlite3
+```
 
 # Result
+
 .
 └── Alma Viajera
 
@@ -60,3 +63,6 @@ Alma Viajera
     ├── templates
     ├── manage.py
     └── db.sqlite3
+***
+
+***
