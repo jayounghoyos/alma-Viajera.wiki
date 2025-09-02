@@ -16,16 +16,14 @@ Methods
 # Usuario final (hereda de usuario)
 Attributes
 * direccion
-* historial
 
 Methods
 * agregarAlCarrito(item)
 * realizarReserva(reserva)
 * verHistorial()
 
-# Usuario vendedor
+# Usuario vendedor (hereda de usuario)
 Attributes
-* itemsPublicados (lista de Items)
 * descripción
 
 Methods
@@ -61,7 +59,6 @@ Attribute
 * imagenes
 * disponibilidad (para tours/actividades)
 * stock (para souvenirs)
-* reviews
 
 Methods
 * actualizarInfo()
