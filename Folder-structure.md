@@ -33,6 +33,7 @@ Alma Viajera
 # Result
 
 .
+
 └── Alma Viajera
     ├── apps
     │   ├── __init__.py
