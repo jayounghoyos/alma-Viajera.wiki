@@ -48,6 +48,14 @@ Methods
 * vaciarCarrito()
 * confirmarCompra()
 
+# CarritoItem
+Attributes
+* carrito_id
+* item_id
+* cantidad
+
+Methods 
+
 # Item (lugar, tour, souvenir, comida, actividad)
 Attribute
 * id
