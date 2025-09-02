@@ -98,6 +98,7 @@ Attribute
 * fecha
 
 Methods
+* realizarReview()
 * editarReview()
 * eliminarReview()
 
