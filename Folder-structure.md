@@ -32,10 +32,9 @@ Alma Viajera
 
 # Result
 
-.
 
-└── Alma Viajera
 
+- Alma Viajera
     ├── apps
     │   ├── __init__.py
     │   ├── core (landing page, about)
