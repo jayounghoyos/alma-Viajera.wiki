@@ -33,10 +33,9 @@ Alma Viajera
 ```
 
 # Result
-
+```
 .
 └── Alma Viajera
-
     ├── apps
     │   ├── __init__.py
     │   ├── core (landing page, about)
@@ -63,6 +62,4 @@ Alma Viajera
     ├── templates
     ├── manage.py
     └── db.sqlite3
-***
-
-***
+```
