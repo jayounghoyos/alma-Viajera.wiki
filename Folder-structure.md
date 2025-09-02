@@ -13,7 +13,7 @@ Alma Viajera
     catalog
       models.py (Item, Categoría)
     cart
-      models.py (Carrito)
+      models.py (Carrito, CarritoItem)
     order
       models.py (Reserva, Factura)
     payment
