@@ -1,32 +1,32 @@
-# Usuario final
+# Usuario
 Attributes
 * id
 * nombre
 * email
 * contraseña
 * telefono
-* direccion
-* historial
+* ubicación
 
 Methods
 * registrarse()
 * iniciarSesion()
 * cerrarSesion()
+* editarPerfil()
+
+# Usuario final (hereda de usuario)
+Attributes
+* direccion
+* historial
+
+Methods
 * agregarAlCarrito(item)
 * realizarReserva(reserva)
 * verHistorial()
-* dejarReview(review)
 
 # Usuario vendedor
-
 Attributes
-* id
-* nombreNegocio
-* email
-* contraseña
-* telefono
-* ubicacion
 * itemsPublicados (lista de Items)
+* descripción
 
 Methods
 * registrarse()
