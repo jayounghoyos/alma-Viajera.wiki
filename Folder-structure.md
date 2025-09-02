@@ -15,9 +15,7 @@ Alma Viajera
     cart
       models.py (Carrito, CarritoItem)
     order
-      models.py (Reserva, Factura)
-    payment
-      models.py (Pago)
+      models.py (Reserva, Factura, Pago)
     review
       models.py (Review)
   config (inner project package)
@@ -48,8 +46,6 @@ Alma Viajera
     │   │   └── models.py (Carrito)
     │   ├── order
     │   │   └── models.py (Reserva, Factura)
-    │   ├── payment
-    │   │   └── models.py (Pago)
     │   └── review
     │       └── models.py (Review)
     ├── config (inner project package)
