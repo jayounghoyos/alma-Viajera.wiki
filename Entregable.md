@@ -24,8 +24,9 @@ Desconexión entre los viajeros que buscan experiencias turísticas auténticas 
 <img width="3227" height="739" alt="clases" src="https://github.com/user-attachments/assets/f3ce4659-e553-4820-975d-0888de7df1d9" />
 
 
-# relación entre los clientes y el servidor y sus capas
+# relación entre los clientes y el servidor y sus capas (MVT)
 
+<img width="3333" height="3840" alt="Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-09-10-015941" src="https://github.com/user-attachments/assets/69e5d0da-9a36-48f2-bdc5-09f055d1d7ad" />
 
 
 # [Guía de los estilos y sus capas](https://github.com/jayounghoyos/alma-Viajera/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)
