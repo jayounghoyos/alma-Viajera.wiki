@@ -1,5 +1,5 @@
 # Mapa de búsqueda
-<img width="1804" height="863" alt="image" src="https://github.com/user-attachments/assets/ed53d522-6f5b-473b-9368-325b1d68966f" />
+<img width="1304" height="463" alt="image" src="https://github.com/user-attachments/assets/ed53d522-6f5b-473b-9368-325b1d68966f" />
 
 # Barra de búsqueda
 <img width="894" height="107" alt="image" src="https://github.com/user-attachments/assets/e9f85e94-2bc3-4ebe-81e7-546be9af6977" />
