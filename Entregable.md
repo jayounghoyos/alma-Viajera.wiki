@@ -4,6 +4,10 @@ Integrantes:
 - Isabela mendoza
 - Alejandro Posada
 
+#Nuevo logo con color más acorde al proyecto
+![WhatsApp Image 2025-11-03 at 4 56 09 PM](https://github.com/user-attachments/assets/74f57fca-ef04-4dc4-a535-ac9040763c7a)
+
+# Logo anterior
 ![WhatsApp Image 2025-08-25 at 23 42 17_87a7ec19](https://github.com/user-attachments/assets/18a6d182-bbd6-4616-b690-efc7301353f3)
 
 Alma viajera es un e-commerce donde hacemos reservas de servicios turísticos, ayudando no solo a los grandes y clásicos servicios turísticos sino también a los pequeños empredimientos y servicios que de otra manera podrían pasar desapercibidos y que ¡incluso! representan al lugar que estas visitando.
