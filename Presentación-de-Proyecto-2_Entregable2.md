@@ -85,3 +85,5 @@ Ese endpoint genera la imagen del QR que se muestra en qr_reservation y que expo
 * La inversión de dependencias está en el módulo apps/core/services/exporters.py. Allí definimos una interfaz abstracta QRExporter con el método export(). Luego implementamos varias clases concretas (PDFExporter, HTMLExporter, QRViewExporter) que generan la salida de la reserva de distintas maneras (PDF, HTML listo para imprimi).
 
 * La vista export_qr (apps/core/views.py) depende de la interfaz, no de una clase específica: recibe cualquier objeto que cumpla QRExporter (por defecto usa PDFExporter). Gracias a eso podemos cambiar o inyectar otro exportador sin tocar la lógica de la vista, cumpliendo el principio de inversión de dependencias.
+
+<img width="479" height="126" alt="image" src="https://github.com/user-attachments/assets/96f20885-7179-48cf-a04b-2378cfcff4d2" />
