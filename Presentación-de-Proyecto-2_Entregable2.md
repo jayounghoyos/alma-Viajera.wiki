@@ -29,8 +29,8 @@ Las pruebas unitarias incluidas cubren dos pilares del funcionamiento de Alma Vi
 * **Calificaciones de productos (apps/catalog/tests.py)**
     Se validan los métodos del modelo Item que calculan el promedio de calificaciones y la distribución de estrellas. Las pruebas crean categorías, vendedores
     y usuarios de ejemplo, registran diferentes combinaciones de calificaciones y comprueban los resultados esperados cuando no hay reseñas, cuando solo
-    existe una y cuando existen varias (incluyendo promedios con medias estrellas). Así garantizamos que la información mostrada al usuario —promedios y
-    visualización de estrellas— sea coherente con los datos almacenados.
+    existe una y cuando existen varias (incluyendo promedios con medias estrellas). Así garantizamos que la información mostrada al usuario ,promedios y
+    visualización de estrellas, sea coherente con los datos almacenados.
 * **Cálculo del carrito de compras (apps/cart/tests.py)**
     Se comprueban los métodos Carrito.calcular_total() y la propiedad CarritoItem.subtotal. Las pruebas levantan un carrito con distintos escenarios (vacío,
     un solo ítem, múltiples ítems, cantidades mayores a uno) y verifican que el total y los subtotales se actualicen correctamente tanto en memoria como en la
