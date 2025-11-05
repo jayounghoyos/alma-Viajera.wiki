@@ -13,7 +13,7 @@
 ## Se implentó el feedback que nos dió el profe frente a los colores del logo (ya mantiene un azul más acorde a la web)
 
 ## Diagrama de clases
-<img width="1920" height="1094" alt="clases" src="https://github.com/user-attachments/assets/713fef8c-d3f6-4939-a486-8485c2cbb2c0" />
+<img width="1920" height="940" alt="clases" src="https://github.com/user-attachments/assets/713fef8c-d3f6-4939-a486-8485c2cbb2c0" />
 
 ## Diagrama de Arquitectura
 Ahora actualizado para que se vea la conexión a las APIs aliadas y al bucket para las imágenes (si la imagen no se ve tan bien, puede hacer click derecho "abrir imagen en nueva pestaña" para que se vea mejor el diagrama)
